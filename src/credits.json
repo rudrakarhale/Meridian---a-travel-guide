@@ -1,0 +1,98 @@
+{
+  "patagonia": {
+    "credit": "Pedro Szekely",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg",
+    "license": "CC BY-SA 2.0",
+    "url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 2880,
+    "height": 2160
+  },
+  "kyoto": {
+    "credit": "Luka Peternel",
+    "source": "https://commons.wikimedia.org/wiki/File:Fushimi-Inari-Shrine-Senbon-Torii-2018-Luka-Peternel.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 2880,
+    "height": 1920
+  },
+  "lofoten": {
+    "credit": "Ximonic (Simo Räsänen)",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamn%C3%B8ya,_Topp%C3%B8ya,_Olenils%C3%B8ya_and_other_islands_of_Reinefjorden_in_Moskenes,_Nordland,_Norway,_2022_June.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 2880,
+    "height": 1441
+  },
+  "petra": {
+    "credit": "Diego Delso",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Monastery,_Petra,_Jordan8.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 2880,
+    "height": 1902
+  },
+  "faroe": {
+    "credit": "Mike Maguire",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%A1sadalur_(51256491640).jpg",
+    "license": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 2880,
+    "height": 1920
+  },
+  "uyuni": {
+    "credit": "Kuroiniisan",
+    "source": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 2880,
+    "height": 1923
+  },
+  "angkor": {
+    "credit": "lumoplank",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_from_Phnom_Bakheng.jpg",
+    "license": "CC0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 2880,
+    "height": 1920
+  },
+  "socotra": {
+    "credit": "Hexli98",
+    "source": "https://commons.wikimedia.org/wiki/File:Sokotra.JPG",
+    "license": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 2880,
+    "height": 1920
+  },
+  "moraine": {
+    "credit": "Robert Berdan",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC2528_Morraine_Lake_Banff_National_Park,_Alberta.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 2880,
+    "height": 1304
+  },
+  "santorini": {
+    "credit": "Skigo Wedding Stories",
+    "source": "https://commons.wikimedia.org/wiki/File:Oia_Santorini_2023.jpg",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 1920,
+    "height": 1280
+  },
+  "sossusvlei": {
+    "credit": "Diego Delso",
+    "source": "https://commons.wikimedia.org/wiki/File:Duna_en_Sossusvlei,_Namibia,_2018-08-06,_DD_002.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 2880,
+    "height": 1608
+  },
+  "cappadocia": {
+    "credit": "Ratta Pak",
+    "source": "https://commons.wikimedia.org/wiki/File:Balloons_At_Cappadocia_(58997524).jpeg",
+    "license": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 2048,
+    "height": 1396
+  }
+}
